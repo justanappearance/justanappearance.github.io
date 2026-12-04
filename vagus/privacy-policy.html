@@ -241,7 +241,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 <header class="doc-header">
   <span class="app-label">Vagus</span>
   <h1>Privacy Policy</h1>
-  <p class="doc-meta">Effective date: July 2, 2026 &nbsp;·&nbsp; Last updated: November 10, 2026</p>
+  <p class="doc-meta">Effective date: July 2, 2026 &nbsp;·&nbsp; Last updated: December 3, 2026</p>
 </header>
 
 <div class="section">
@@ -290,6 +290,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
           <td>Last.fm username (optional)</td>
           <td>If you choose to connect Last.fm, your Last.fm username is saved with your Vagus account so you don't have to enter it again after reinstalling or on a new phone. It is used to read your listening history from Last.fm. An API key, if you add your own, stays on your device only. That history stays on your device, where it marks what you've already heard.</td>
         </tr>
+        <tr>
+          <td>App usage statistics</td>
+          <td>From version 1.0.6, Vagus uses Google Analytics for Firebase to count how the app is used: installs, how often it's opened, and when you sign up, add artists or save a playlist file (with counts, such as how many artists were added). This uses a random app instance ID, not your name, email or account ID, and never includes which artists you follow, your tags or your listening history. It is used only to understand what works and improve Vagus, never for advertising: the advertising ID is not collected and ad personalization is turned off.</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -306,7 +310,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
     <li>Location data</li>
     <li>Contacts or address book</li>
     <li>Microphone or camera access</li>
-    <li>Any app data from users who are not signed in</li>
+    <li>Your advertising ID</li>
+    <li>Which artists you follow, your tags or your listening history, in usage statistics</li>
   </ul>
 </div>
 
@@ -315,7 +320,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   <p>Vagus uses the following third-party services to function. Each service's privacy practices are governed by their own policies.</p>
 
   <h3>Firebase (Google)</h3>
-  <p>Used for account authentication (Firebase Auth), cloud data storage (Firestore), push notifications (Cloud Messaging), and server-side processing (Cloud Functions). Governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+  <p>Used for account authentication (Firebase Auth), cloud data storage (Firestore), push notifications (Cloud Messaging), server-side processing (Cloud Functions), and app usage statistics (Google Analytics for Firebase, described above). Governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
   <h3>Spotify Web API</h3>
   <p>Used to search for artists and retrieve artist/album metadata using an app-level access token. <strong>Vagus does not connect to your Spotify account</strong> and cannot access your Spotify library, listening history, playlists, or playback. No user Spotify credentials or tokens are collected or stored. Governed by <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">Spotify's Privacy Policy</a>.</p>
