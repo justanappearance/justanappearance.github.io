@@ -124,6 +124,7 @@
   /* Alternate sides so the page reads as a zigzag, not a column of phones. */
   main .feature:nth-of-type(even):not(.two):not(.text-only) { grid-template-columns: 230px 1fr; }
   main .feature:nth-of-type(even):not(.two):not(.text-only) .shots { order: -1; }
+  .also ul { margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
   .pitch { background: var(--accent-bg); border-color: transparent; }
   .pitch div { display: flex; flex-direction: column; gap: 14px; }
   .cta {
@@ -193,6 +194,15 @@
       <img src="img/feature-inbox.webp" alt="The Vagus Inbox, listing new releases from followed artists with their tiers and tags" width="720" height="1560" loading="lazy">
     </div>
   </section>
+  <section class="card feature" id="import-playlist">
+    <div class="feature-text">
+      <h2>Follow every artist in a playlist at once</h2>
+      <p>Export a playlist from Spotify, Apple Music or YouTube Music as a CSV file, open it in Vagus, and every artist in it is followed in one go.</p>
+      <p class="how">Give them all a tier and tags on the way in, or only the artists you don't follow yet.</p>
+    </div>    <div class="shots">
+      <video src="img/feature-import.mp4" poster="img/feature-import-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Downloading a Spotify playlist as a CSV from Exportify and importing it into Vagus, with a tier and tags for every artist"></video>
+    </div>
+  </section>
   <section class="card feature two" id="tiers-and-tags">
     <div class="feature-text">
       <h2>Sort your artists your way</h2>
@@ -203,6 +213,25 @@
       <img src="img/feature-filters.webp" alt="The filter panel with tiers, genres, tags, listened status and release type" width="720" height="1560" loading="lazy">
     </div>
   </section>
+  <section class="card feature" id="notify-for">
+    <div class="feature-text">
+      <h2>Only get notified for the artists you care about most</h2>
+      <p>Notify for picks which tiers and tags send you a notification, like S tier only. Everyone else still lands quietly in your Inbox.</p>
+      <p class="how">Settings, Notify for. Nothing picked means every artist notifies you.</p>
+    </div>    <div class="shots">
+      <img src="img/feature-notify.webp" alt="The Notify for dialog: S tier selected, with tags Check Out, Highlights and Production" width="720" height="617" loading="lazy">
+    </div>
+  </section>
+  <section class="card feature two" id="catalogue">
+    <div class="feature-text">
+      <h2>Every release from every artist you follow, in one list</h2>
+      <p>The Catalogue holds every album, EP and single your artists have put out, newest first, not just what came out this week.</p>
+      <p class="how">Filter it by tier, genre, tag, listened or not, favorites, upcoming and release type, or search it.</p>
+    </div>    <div class="shots">
+      <img src="img/feature-catalogue.webp" alt="The Vagus Catalogue: recent releases from followed artists with tiers and genre tags" width="720" height="1560" loading="lazy">
+      <img src="img/feature-catalogue-filter.webp" alt="The Catalogue filter panel: tier, genre, tags, missing tags, listened status, favorites and release type" width="720" height="1560" loading="lazy">
+    </div>
+  </section>
   <section class="card feature" id="inbox-to-playlist">
     <div class="feature-text">
       <h2>Pick a mood, send it all to a playlist</h2>
@@ -210,6 +239,15 @@
       <p class="how">Connect Last.fm and what you've already played is marked as listened, so "everything I haven't heard" is one tap.</p>
     </div>    <div class="shots">
       <video src="img/feature-send.mp4" poster="img/feature-send-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Filtering the Catalogue to S-tier albums and EPs, selecting them and saving 48 songs for a playlist"></video>
+    </div>
+  </section>
+  <section class="card feature" id="lastfm-listened">
+    <div class="feature-text">
+      <h2>Last.fm marks what you've heard, song by song</h2>
+      <p>Connect Last.fm and every song you've played is checked off on its album, so you can see you've heard 12 of 16 and which four are left.</p>
+      <p class="how">Releases you've played are marked listened in the Inbox and Catalogue on their own, so what's left to hear is easy to find.</p>
+    </div>    <div class="shots">
+      <img src="img/feature-lastfm.webp" alt="Don Toliver's NITROUS in Vagus: 12 of 16 songs checked off as listened from Last.fm" width="720" height="993" loading="lazy">
     </div>
   </section>
   <section class="card feature" id="popular-songs">
@@ -230,6 +268,15 @@
       <video src="img/feature-discography.mp4" poster="img/feature-discography-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Selecting all 146 of Don Toliver's songs in Vagus and saving them for a playlist"></video>
     </div>
   </section>
+  <section class="card feature" id="favorites">
+    <div class="feature-text">
+      <h2>Keep your favorite albums close</h2>
+      <p>Heart the releases you love and they stand out wherever they appear, with a heart and an outline.</p>
+      <p class="how">Filter the Catalogue or Inbox to Favorites to see them all together, or heart a whole selection at once.</p>
+    </div>    <div class="shots">
+      <img src="img/feature-favorites.webp" alt="The Vagus Catalogue filtered to S tier, with favorited releases outlined and marked with a heart" width="720" height="1560" loading="lazy">
+    </div>
+  </section>
   <section class="card feature" id="history">
     <div class="feature-text">
       <h2>See what you've been playing, and follow those artists</h2>
@@ -238,6 +285,16 @@
     </div>    <div class="shots">
       <img src="img/feature-history.webp" alt="Vagus History: recent plays from Last.fm with album art and tags" width="720" height="1560" loading="lazy">
     </div>
+  </section>
+  <section class="card also">
+    <h2>And also</h2>
+    <ul>
+      <li>Playlists go to Spotify, Apple Music, YouTube Music, Tidal and more, matched by each song's exact recording code.</li>
+      <li>Genres fill in on their own, from what labels file each release under.</li>
+      <li>On Fridays, new releases are checked at 12:30 and 3 AM Eastern, so they're waiting when you wake up.</li>
+      <li>Your artists, tiers and tags are backed up to your account.</li>
+      <li>In 13 languages.</li>
+    </ul>
   </section>
   <section class="card pitch">
     <div>
