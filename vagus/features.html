@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vagus Features: New Release Alerts, Artist Tiers and Tags, Popular Songs</title>
-<meta name="description" content="Vagus is a free Android app that tracks new releases from the artists you follow, sorts them into tiers and tags, ranks any artist's popular songs and sends it all to a playlist.">
+<meta name="description" content="Vagus is a free app for Android and iPhone that tracks new releases from the artists you follow, sorts them into tiers and tags, ranks any artist's popular songs and sends it all to a playlist.">
 <link rel="canonical" href="https://justanappearance.com/vagus/features">
 <meta name="theme-color" content="#061418">
 <link rel="icon" href="img/icon-192.webp">
@@ -160,6 +160,8 @@
   @media (min-width: 1800px) { body { zoom: 1.2; } }
   @media (min-width: 2300px) { body { zoom: 1.4; } }
   @media (min-width: 3200px) { body { zoom: 1.8; } }
+  /* Pictures in the real Pixel frame: no rounded clipping or outline (2026-12-19). */
+  img.framed { border-radius: 0 !important; background: none; box-shadow: none; }
 </style>
 <!-- GoatCounter: visit counts and sources, no cookies (Mike, 2026-12-14). -->
 <script data-goatcounter="https://justanappearance.goatcounter.com/count"
@@ -179,7 +181,7 @@
     </nav>
     <div class="hero-text">
       <h1>What Vagus does</h1>
-      <p>A free Android app that tracks every new release from the artists you follow, and helps you sort it and play it.</p>
+      <p>A free app for Android and iPhone that tracks every new release from the artists you follow, and helps you sort it and play it.</p>
     </div>
   </div>
 </header>
@@ -191,7 +193,7 @@
       <p>Every album, EP and single from the artists you follow lands in your Inbox, with a notification when it's out. No algorithm decides what you see, and you don't need a Spotify account.</p>
       <p class="how">Follow artists by searching for them, or import a whole playlist at once.</p>
     </div>    <div class="shots">
-      <img src="img/feature-inbox.webp" alt="The Vagus Inbox, listing new releases from followed artists with their tiers and tags" width="720" height="1560" loading="lazy">
+      <img src="img/feature-inbox.webp" class="framed" alt="The Vagus Inbox, listing new releases from followed artists with their tiers and tags" width="720" height="1523" loading="lazy">
     </div>
   </section>
   <section class="card feature" id="import-playlist">
@@ -203,14 +205,13 @@
       <video src="img/feature-import.mp4" poster="img/feature-import-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Downloading a Spotify playlist as a CSV from Exportify and importing it into Vagus, with a tier and tags for every artist"></video>
     </div>
   </section>
-  <section class="card feature two" id="tiers-and-tags">
+  <section class="card feature" id="tiers-and-tags">
     <div class="feature-text">
       <h2>Sort your artists your way</h2>
       <p>Put the artists you never want to miss in S tier, and make tags that mean whatever you want: Check Out, Highlights, Gym. Genres fill in on their own.</p>
       <p class="how">Then filter the Inbox, the Catalogue or your artist list by any mix of them. Tap a tag twice to leave it out.</p>
     </div>    <div class="shots">
-      <img src="img/feature-tags.webp" alt="Manage tags: tiers S, A and B, automatic genres, and custom tags Check Out and Highlights" width="720" height="1560" loading="lazy">
-      <img src="img/feature-filters.webp" alt="The filter panel with tiers, genres, tags, listened status and release type" width="720" height="1560" loading="lazy">
+      <img src="img/feature-filters.webp" class="framed" alt="The filter panel with tiers, genres, tags, listened status and release type" width="720" height="1523" loading="lazy">
     </div>
   </section>
   <section class="card feature" id="notify-for">
@@ -222,14 +223,11 @@
       <img src="img/feature-notify.webp" alt="The Notify for dialog: S tier selected, with tags Check Out, Highlights and Production" width="720" height="617" loading="lazy">
     </div>
   </section>
-  <section class="card feature two" id="catalogue">
+  <section class="card feature text-only" id="catalogue">
     <div class="feature-text">
       <h2>Every release from every artist you follow, in one list</h2>
       <p>The Catalogue holds every album, EP and single your artists have put out, newest first, not just what came out this week.</p>
       <p class="how">Filter it by tier, genre, tag, listened or not, favorites, upcoming and release type, or search it.</p>
-    </div>    <div class="shots">
-      <img src="img/feature-catalogue.webp" alt="The Vagus Catalogue: recent releases from followed artists with tiers and genre tags" width="720" height="1560" loading="lazy">
-      <img src="img/feature-catalogue-filter.webp" alt="The Catalogue filter panel: tier, genre, tags, missing tags, listened status, favorites and release type" width="720" height="1560" loading="lazy">
     </div>
   </section>
   <section class="card feature" id="inbox-to-playlist">
@@ -256,7 +254,7 @@
       <p>Every artist page ranks their songs by how many people listen to them, every song with listener counts, right on your phone. Spotify stops at 10 and shows counts only on desktop.</p>
       <p class="how">Sort by popularity or release date, and drag down the list to pick a run of songs for a playlist.</p>
     </div>    <div class="shots">
-      <img src="img/feature-popular.webp" alt="Don Toliver's songs ranked by Last.fm listeners in Vagus, from No Idea at 1.3M down" width="720" height="1560" loading="lazy">
+      <img src="img/feature-popular.webp" class="framed" alt="Don Toliver's songs ranked by Last.fm listeners in Vagus, from No Idea at 1.3M down" width="720" height="1523" loading="lazy">
     </div>
   </section>
   <section class="card feature" id="full-discography">
@@ -268,13 +266,11 @@
       <video src="img/feature-discography.mp4" poster="img/feature-discography-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Selecting all 146 of Don Toliver's songs in Vagus and saving them for a playlist"></video>
     </div>
   </section>
-  <section class="card feature" id="favorites">
+  <section class="card feature text-only" id="favorites">
     <div class="feature-text">
       <h2>Keep your favorite albums close</h2>
       <p>Heart the releases you love and they stand out wherever they appear, with a heart and an outline.</p>
       <p class="how">Filter the Catalogue or Inbox to Favorites to see them all together, or heart a whole selection at once.</p>
-    </div>    <div class="shots">
-      <img src="img/feature-favorites.webp" alt="The Vagus Catalogue filtered to S tier, with favorited releases outlined and marked with a heart" width="720" height="1560" loading="lazy">
     </div>
   </section>
   <section class="card feature" id="history">
@@ -283,7 +279,7 @@
       <p>Connect Last.fm and History shows everything you have played, with the tiers and tags of artists you already follow.</p>
       <p class="how">Heard something good? Tap the plus next to it and follow the artist right there.</p>
     </div>    <div class="shots">
-      <img src="img/feature-history.webp" alt="Vagus History: recent plays from Last.fm with album art and tags" width="720" height="1560" loading="lazy">
+      <img src="img/feature-history.webp" class="framed" alt="Vagus History: recent plays from Last.fm with album art and tags" width="720" height="1523" loading="lazy">
     </div>
   </section>
   <section class="card also">
@@ -300,8 +296,11 @@
     <div>
       <h2>Why I made Vagus</h2>
       <p>I love music, but finding new music from the artists I already like was harder than it should be. There was no one place to see it all, and nothing told me when an artist released something. So I built the app I wanted: it tells me when music comes out, and lets me sort my artists so when I want a certain sound, I pick it, send it to a playlist and listen.</p>
-      <p>Free on Android, no ads. An iPhone version is on the way.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dfeatures%26utm_campaign%3Dfeatures">Get it on Google Play</a>
+      <p>Free on Android and iPhone, no ads.</p>
+      <p class="store-badges" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0">
+        <a href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dfeatures%26utm_campaign%3Dfeatures"><img src="img/badge-google-play.png" alt="Get it on Google Play" height="44" style="height:44px;width:auto;display:block"></a>
+        <a href="https://apps.apple.com/app/id6848789884"><img src="img/badge-app-store.svg" alt="Download on the App Store" height="44" style="height:44px;width:auto;display:block"></a>
+      </p>
     </div>
   </section>
 </main>

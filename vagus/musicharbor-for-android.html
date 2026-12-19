@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MusicHarbor for Android? Try Vagus, a New Release Tracker</title>
-<meta name="description" content="MusicHarbor isn't on Android. Vagus is a free Android app that tracks new releases from the artists you follow.">
+<meta name="description" content="MusicHarbor isn't on Android. Vagus is a free app for Android and iPhone that tracks new releases from the artists you follow.">
 <link rel="canonical" href="https://justanappearance.com/vagus/musicharbor-for-android">
 <meta name="theme-color" content="#061418">
 <link rel="icon" href="img/icon-192.webp">
@@ -151,6 +151,8 @@
   @media (min-width: 1800px) { body { zoom: 1.2; } }
   @media (min-width: 2300px) { body { zoom: 1.4; } }
   @media (min-width: 3200px) { body { zoom: 1.8; } }
+  /* Pictures in the real Pixel frame: no rounded clipping or outline (2026-12-19). */
+  img.framed { border-radius: 0 !important; background: none; box-shadow: none; }
 </style>
 <!-- GoatCounter: visit counts and sources, no cookies (Mike, 2026-12-14). -->
 <script data-goatcounter="https://justanappearance.goatcounter.com/count"
@@ -198,12 +200,15 @@
     <p>Missing something you used in MusicHarbor? <a href="feedback">Suggest it</a>. Every suggestion gets read.</p>
   </section>
   <section class="card pitch">
-    <img src="img/screen-inbox.webp" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
+    <img src="img/screen-inbox.webp" class="framed" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
     <div>
       <h2>Vagus: every new release, in one place</h2>
       <p>I built Vagus because finding new music from artists I already love was harder than it should be. Follow your artists (or import a whole playlist), and every new album, EP and single lands in your Inbox. Sort artists into tiers and tags, filter to what you're in the mood for, and send everything you haven't heard to a playlist in one go.</p>
-      <p>Free on Android, no ads. <a href="features">See everything Vagus does</a>.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dmusicharbor-for-android">Get it on Google Play</a>
+      <p>Free on Android and iPhone, no ads. <a href="features">See everything Vagus does</a>.</p>
+      <p class="store-badges" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0">
+        <a href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dmusicharbor-for-android"><img src="img/badge-google-play.png" alt="Get it on Google Play" height="44" style="height:44px;width:auto;display:block"></a>
+        <a href="https://apps.apple.com/app/id6848789884"><img src="img/badge-app-store.svg" alt="Download on the App Store" height="44" style="height:44px;width:auto;display:block"></a>
+      </p>
     </div>
   </section>
 </main>

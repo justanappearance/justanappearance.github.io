@@ -151,6 +151,8 @@
   @media (min-width: 1800px) { body { zoom: 1.2; } }
   @media (min-width: 2300px) { body { zoom: 1.4; } }
   @media (min-width: 3200px) { body { zoom: 1.8; } }
+  /* Pictures in the real Pixel frame: no rounded clipping or outline (2026-12-19). */
+  img.framed { border-radius: 0 !important; background: none; box-shadow: none; }
 </style>
 <!-- GoatCounter: visit counts and sources, no cookies (Mike, 2026-12-14). -->
 <script data-goatcounter="https://justanappearance.goatcounter.com/count"
@@ -189,19 +191,22 @@
 
   <section class="card">
     <h2>The fast way</h2>
-    <p>Vagus, the Android app I made, lists every song an artist has released, ranked by how many people listen to them. Open the artist, tap See all, select everything, and send it. In the clip below, that's all 146 Don Toliver songs in a few seconds, each song once. Every song means every song: there's no cap, and tracks too obscure to have a listener count are listed at the bottom instead of left out.</p>
+    <p>Vagus, the app I made, lists every song an artist has released, ranked by how many people listen to them. Open the artist, tap See all, select everything, and send it. In the clip below, that's all 146 Don Toliver songs in a few seconds, each song once. Every song means every song: there's no cap, and tracks too obscure to have a listener count are listed at the bottom instead of left out.</p>
     <figure class="shot">
       <video src="img/feature-discography.mp4" poster="img/feature-discography-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Selecting all 146 of Don Toliver's songs in Vagus and saving them for a playlist"></video>
     </figure>
     <p>Vagus saves the songs as a playlist file, and the free TuneMyMusic site moves it into Spotify, Apple Music, YouTube Music, Tidal and others. You can also pick just the albums, or only the songs you haven't heard yet.</p>
   </section>
   <section class="card pitch">
-    <img src="img/screen-inbox.webp" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
+    <img src="img/screen-inbox.webp" class="framed" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
     <div>
       <h2>Vagus: every new release, in one place</h2>
       <p>I built Vagus because finding new music from artists I already love was harder than it should be. Follow your artists (or import a whole playlist), and every new album, EP and single lands in your Inbox. Sort artists into tiers and tags, filter to what you're in the mood for, and send everything you haven't heard to a playlist in one go.</p>
-      <p>Free on Android, no ads. <a href="features">See everything Vagus does</a>.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Ddiscography-to-playlist">Get it on Google Play</a>
+      <p>Free on Android and iPhone, no ads. <a href="features">See everything Vagus does</a>.</p>
+      <p class="store-badges" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0">
+        <a href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Ddiscography-to-playlist"><img src="img/badge-google-play.png" alt="Get it on Google Play" height="44" style="height:44px;width:auto;display:block"></a>
+        <a href="https://apps.apple.com/app/id6848789884"><img src="img/badge-app-store.svg" alt="Download on the App Store" height="44" style="height:44px;width:auto;display:block"></a>
+      </p>
     </div>
   </section>
 </main>

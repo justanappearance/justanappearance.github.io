@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vagus: Music Release Tracker and Organizer for Android</title>
-<meta name="description" content="Vagus is an Android app that tracks new music releases from the artists you follow and lets you organize those artists with tiers and tags of your own.">
+<title>Vagus: Music Release Tracker and Organizer for Android and iPhone</title>
+<meta name="description" content="Vagus is an app for Android and iPhone that tracks new music releases from the artists you follow and lets you organize those artists with tiers and tags of your own.">
 <link rel="canonical" href="https://justanappearance.com/vagus/">
 <meta name="theme-color" content="#061418">
 <link rel="icon" href="img/icon-192.webp">
@@ -218,10 +218,8 @@
   .feature-copy p { margin-top: 16px; color: var(--muted); font-size: 18px; max-width: 42ch; }
   .phone {
     justify-self: center; position: relative;
-    width: min(100%, 300px); padding: 10px;
-    background: #0A0F12; border: 1px solid rgba(255,255,255,0.08);
-    border-radius: 44px; cursor: zoom-in;
-    box-shadow: 0 40px 80px -30px rgba(0,0,0,0.6);
+    width: min(100%, 300px); padding: 0;
+    background: none; border: 0; cursor: zoom-in;
     transition: transform .3s;
   }
   .phone::before {
@@ -240,7 +238,7 @@
   }
   .lightbox::backdrop { background: rgba(3,10,12,0.85); backdrop-filter: blur(4px); }
   /* Fits the window height with breathing room, so the close button stays in view. */
-  .lightbox img { display: block; max-height: calc(100vh - 96px); max-width: calc(100vw - 96px); width: auto; border-radius: 28px; cursor: zoom-out; }
+  .lightbox img { display: block; max-height: calc(100vh - 96px); max-width: calc(100vw - 96px); width: auto; cursor: zoom-out; }
   .lightbox-close {
     position: absolute; top: -14px; right: -14px;
     width: 40px; height: 40px; border-radius: 50%; border: 0;
@@ -367,6 +365,8 @@
   @media (min-width: 1800px) { body > :not(dialog) { zoom: 1.2; } }
   @media (min-width: 2300px) { body > :not(dialog) { zoom: 1.4; } }
   @media (min-width: 3200px) { body > :not(dialog) { zoom: 1.8; } }
+  /* Pictures in the real Pixel frame: no rounded clipping or outline (2026-12-19). */
+  img.framed { border-radius: 0 !important; background: none; box-shadow: none; }
 </style>
 <script data-goatcounter="https://justanappearance.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -386,13 +386,16 @@
 
     <div class="hero-grid">
       <div>
-        <span class="eyebrow" data-reveal>Music release tracker and organizer for Android</span>
+        <span class="eyebrow" data-reveal>Music release tracker and organizer for Android and iPhone</span>
         <h1 data-reveal style="--d:.08s">Organize the artists you love. <em>Never miss what they release.</em></h1>
         <p class="lede" data-reveal style="--d:.16s">Every new album, EP and single from your artists lands in one Inbox, and tiers and tags of your own make it easy to find the music you want to hear.</p>
         <div class="actions" data-reveal style="--d:.24s">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dhomepage">Get it on Google Play</a>
-          <a class="btn btn-ghost" href="#how">See how it works</a>
+          <p class="store-badges" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0">
+            <a href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dhomepage"><img src="img/badge-google-play.png" alt="Get it on Google Play" height="48" style="height:48px;width:auto;display:block"></a>
+            <a href="https://apps.apple.com/app/id6848789884"><img src="img/badge-app-store.svg" alt="Download on the App Store" height="48" style="height:48px;width:auto;display:block"></a>
+          </p>
         </div>
+        <p data-reveal style="--d:.3s;margin-top:18px"><a href="#how" style="color:var(--hero-muted);font-weight:600;text-decoration:none">See how it works ↓</a></p>
       </div>
 
       <figure class="art" data-reveal style="--d:.2s">
@@ -414,7 +417,7 @@
           <p>New albums, EPs and singles from the artists you follow land here, newest first. What you've already heard fades out, so the new music stands out.</p>
         </div>
         <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: Every new release, in one Inbox">
-          <img src="img/screen-inbox.webp" alt="The Vagus Inbox: new releases from followed artists, with tiers and tags" width="720" height="1560" loading="lazy">
+          <img src="img/screen-inbox.webp" class="framed" alt="The Vagus Inbox: new releases from followed artists, with tiers and tags" width="720" height="1523" loading="lazy">
         </button>
       </article>
       <article class="feature-row flip">
@@ -423,34 +426,34 @@
           <p>Sort them into tiers, from S for the ones you never want to miss, and add tags of your own like "Check out" or "Gym". Genres are added for you.</p>
         </div>
         <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: Rank your artists your way">
-          <img src="img/screen-artists.webp" alt="The Artists tab: each artist with a tier, tags and genres" width="720" height="1560" loading="lazy">
+          <img src="img/screen-artists.webp" class="framed" alt="The Artists tab: each artist with a tier, tags and genres" width="720" height="1523" loading="lazy">
         </button>
       </article>
       <article class="feature-row">
         <div class="feature-copy" data-reveal>
           <h3>Find exactly what you want to hear</h3>
-          <p>Filter by tier, tag, genre or release type. Tap a filter twice to hide it instead, for "everything except Gym".</p>
+          <p>Filter by tier, tag, genre or release type. Tap a filter twice to hide it instead, for "everything except Gym". Then select everything you haven't heard in one tap and send it to a playlist.</p>
         </div>
         <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: Find exactly what you want to hear">
-          <img src="img/screen-filters.webp" alt="The filter sheet: tiers, genres, tags, listened status and release types" width="720" height="1560" loading="lazy">
+          <img src="img/screen-filters.webp" class="framed" alt="The filter sheet: tiers, genres, tags, listened status and release types" width="720" height="1523" loading="lazy">
         </button>
       </article>
       <article class="feature-row flip">
-        <div class="feature-copy" data-reveal>
-          <h3>Send it all to a playlist</h3>
-          <p>Select everything you haven't heard in one tap, then send it to Spotify, Apple Music, YouTube Music or another app.</p>
-        </div>
-        <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: Send it all to a playlist">
-          <img src="img/screen-send.webp" alt="Selection mode: seven unheard releases selected, ready to send to a playlist" width="720" height="1560" loading="lazy">
-        </button>
-      </article>
-      <article class="feature-row">
         <div class="feature-copy" data-reveal>
           <h3>Every album and single in one place</h3>
           <p>Each artist's full discography, from their newest single back to their first album, with the songs you've played checked off.</p>
         </div>
         <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: Every album and single in one place">
-          <img src="img/screen-artist.webp" alt="An artist page: the artist's photo above their albums, EPs and singles" width="720" height="1560" loading="lazy">
+          <img src="img/screen-artist.webp" class="framed" alt="An artist page: the artist's photo above their albums, EPs and singles" width="720" height="1523" loading="lazy">
+        </button>
+      </article>
+      <article class="feature-row">
+        <div class="feature-copy" data-reveal>
+          <h3>Every song an artist has, ranked</h3>
+          <p>See every song an artist has released, not just their top 10, ranked by how many people listen, with the counts, right on your phone. Find the deep cuts fans love, pick the ones you want, and send them to Spotify, Apple Music, YouTube Music or another app.</p>
+        </div>
+        <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: Every song an artist has, ranked">
+          <img src="img/feature-popular.webp" class="framed" alt="Don Toliver's songs ranked by Last.fm listeners, from No Idea at 1.3M listeners down" width="720" height="1523" loading="lazy">
         </button>
       </article>
       <article class="feature-row flip">
@@ -459,7 +462,7 @@
           <p>Connect Last.fm and your plays show up here, matched to your artists. Add anyone you've been listening to with one tap.</p>
         </div>
         <button class="phone" type="button" data-reveal style="--d:.1s" aria-label="Enlarge: See what you've been playing">
-          <img src="img/screen-history.webp" alt="The History tab: recent plays with tiers, tags and listened checkmarks" width="720" height="1560" loading="lazy">
+          <img src="img/screen-history.webp" class="framed" alt="The History tab: recent plays with tiers, tags and listened checkmarks" width="720" height="1523" loading="lazy">
         </button>
       </article>
       </div>
@@ -526,7 +529,7 @@
         </details>
         <details class="faq-item">
           <summary>Is it on iPhone?</summary>
-          <p>Not yet. Vagus is on Android for now.</p>
+          <p>Yes. Vagus is on the App Store and on Google Play.</p>
         </details>
       </div>
     </div>

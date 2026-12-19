@@ -151,6 +151,8 @@
   @media (min-width: 1800px) { body { zoom: 1.2; } }
   @media (min-width: 2300px) { body { zoom: 1.4; } }
   @media (min-width: 3200px) { body { zoom: 1.8; } }
+  /* Pictures in the real Pixel frame: no rounded clipping or outline (2026-12-19). */
+  img.framed { border-radius: 0 !important; background: none; box-shadow: none; }
 </style>
 <!-- GoatCounter: visit counts and sources, no cookies (Mike, 2026-12-14). -->
 <script data-goatcounter="https://justanappearance.goatcounter.com/count"
@@ -183,19 +185,22 @@
 
   <section class="card">
     <h2>Pick who notifies you</h2>
-    <p>Vagus, the Android app I made, puts every artist you follow into tiers (S for the ones you never want to miss) and tags you make up yourself. In Settings, Notify for picks which of them send you a notification: S tier only, say, or S tier plus everyone tagged Check Out. Tap a tag twice to leave it out instead.</p>
+    <p>Vagus, the app I made, puts every artist you follow into tiers (S for the ones you never want to miss) and tags you make up yourself. In Settings, Notify for picks which of them send you a notification: S tier only, say, or S tier plus everyone tagged Check Out. Tap a tag twice to leave it out instead.</p>
     <figure class="shot">
       <img src="img/feature-notify.webp" alt="The Notify for dialog in Vagus: S tier selected, with tags Check Out, Highlights and Production" width="720" height="617" loading="lazy">
     </figure>
     <p>Everyone else's releases still land quietly in your Inbox, so nothing is lost. You just aren't buzzed for them.</p>
   </section>
   <section class="card pitch">
-    <img src="img/screen-inbox.webp" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
+    <img src="img/screen-inbox.webp" class="framed" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
     <div>
       <h2>Vagus: every new release, in one place</h2>
       <p>I built Vagus because finding new music from artists I already love was harder than it should be. Follow your artists (or import a whole playlist), and every new album, EP and single lands in your Inbox. Sort artists into tiers and tags, filter to what you're in the mood for, and send everything you haven't heard to a playlist in one go.</p>
-      <p>Free on Android, no ads. <a href="features">See everything Vagus does</a>.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dnotifications-for-certain-artists">Get it on Google Play</a>
+      <p>Free on Android and iPhone, no ads. <a href="features">See everything Vagus does</a>.</p>
+      <p class="store-badges" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0">
+        <a href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dnotifications-for-certain-artists"><img src="img/badge-google-play.png" alt="Get it on Google Play" height="44" style="height:44px;width:auto;display:block"></a>
+        <a href="https://apps.apple.com/app/id6848789884"><img src="img/badge-app-store.svg" alt="Download on the App Store" height="44" style="height:44px;width:auto;display:block"></a>
+      </p>
     </div>
   </section>
 </main>

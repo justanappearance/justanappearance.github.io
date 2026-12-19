@@ -151,6 +151,8 @@
   @media (min-width: 1800px) { body { zoom: 1.2; } }
   @media (min-width: 2300px) { body { zoom: 1.4; } }
   @media (min-width: 3200px) { body { zoom: 1.8; } }
+  /* Pictures in the real Pixel frame: no rounded clipping or outline (2026-12-19). */
+  img.framed { border-radius: 0 !important; background: none; box-shadow: none; }
 </style>
 <!-- GoatCounter: visit counts and sources, no cookies (Mike, 2026-12-14). -->
 <script data-goatcounter="https://justanappearance.goatcounter.com/count"
@@ -183,19 +185,22 @@
 
   <section class="card">
     <h2>Every song, matched exactly</h2>
-    <p>In Vagus, the Android app I made, select releases in the Inbox, the Catalogue or an artist's page, and tap the playlist button. Vagus saves a file of every song on them, and TuneMyMusic builds the playlist in Spotify, Apple Music, YouTube Music, Tidal and others. The file carries each song's recording code (ISRC), which names one exact recording, so "Intro" ends up as the right "Intro".</p>
+    <p>In Vagus, the app I made, select releases in the Inbox, the Catalogue or an artist's page, and tap the playlist button. Vagus saves a file of every song on them, and TuneMyMusic builds the playlist in Spotify, Apple Music, YouTube Music, Tidal and others. The file carries each song's recording code (ISRC), which names one exact recording, so "Intro" ends up as the right "Intro".</p>
     <figure class="shot">
       <video src="img/feature-send.mp4" poster="img/feature-send-poster.webp" width="720" height="1560" autoplay muted loop playsinline preload="metadata" aria-label="Filtering the Vagus Catalogue to S-tier albums and EPs, selecting them and saving the songs for a playlist"></video>
     </figure>
     <p>TuneMyMusic's free plan moves up to 500 songs at a time.</p>
   </section>
   <section class="card pitch">
-    <img src="img/screen-inbox.webp" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
+    <img src="img/screen-inbox.webp" class="framed" alt="The Vagus Inbox, listing new releases from followed artists" width="240" loading="lazy">
     <div>
       <h2>Vagus: every new release, in one place</h2>
       <p>I built Vagus because finding new music from artists I already love was harder than it should be. Follow your artists (or import a whole playlist), and every new album, EP and single lands in your Inbox. Sort artists into tiers and tags, filter to what you're in the mood for, and send everything you haven't heard to a playlist in one go.</p>
-      <p>Free on Android, no ads. <a href="features">See everything Vagus does</a>.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dalbums-to-playlist-any-app">Get it on Google Play</a>
+      <p>Free on Android and iPhone, no ads. <a href="features">See everything Vagus does</a>.</p>
+      <p class="store-badges" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0">
+        <a href="https://play.google.com/store/apps/details?id=com.justanappearance.music_tracker&referrer=utm_source%3Dwebsite%26utm_medium%3Dguide%26utm_campaign%3Dalbums-to-playlist-any-app"><img src="img/badge-google-play.png" alt="Get it on Google Play" height="44" style="height:44px;width:auto;display:block"></a>
+        <a href="https://apps.apple.com/app/id6848789884"><img src="img/badge-app-store.svg" alt="Download on the App Store" height="44" style="height:44px;width:auto;display:block"></a>
+      </p>
     </div>
   </section>
 </main>
