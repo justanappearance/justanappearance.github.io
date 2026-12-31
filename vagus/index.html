@@ -621,6 +621,8 @@
     });
     document.querySelectorAll('a[href*="apps.apple.com/app/id6848789884"]').forEach(function (a) {
       var url = new URL(a.href);
+      // pt (the provider token) is required, or Apple ignores ct.
+      url.searchParams.set('pt', '130014918');
       url.searchParams.set('ct', source + '-' + medium);
       a.href = url.toString();
     });
