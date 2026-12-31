@@ -600,5 +600,31 @@
     items.forEach(function (el) { io.observe(el); });
   })();
 </script>
+
+<script>
+  // Arriving from a tagged link (?utm_source=instagram&utm_medium=bio) passes
+  // that source on to the store buttons, so installs show where they came from:
+  // Play via its install referrer (Firebase Analytics), App Store via ct
+  // (App Store Connect campaigns). Untagged visits keep the default links.
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var clean = function (v) { return (v || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40); };
+    var source = clean(q.get('utm_source'));
+    if (!source) return;
+    var medium = clean(q.get('utm_medium')) || 'link';
+    var campaign = clean(q.get('utm_campaign'));
+    var referrer = 'utm_source=' + source + '&utm_medium=' + medium + (campaign ? '&utm_campaign=' + campaign : '');
+    document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
+      var url = new URL(a.href);
+      url.searchParams.set('referrer', referrer);
+      a.href = url.toString();
+    });
+    document.querySelectorAll('a[href*="apps.apple.com/app/id6848789884"]').forEach(function (a) {
+      var url = new URL(a.href);
+      url.searchParams.set('ct', source + '-' + medium);
+      a.href = url.toString();
+    });
+  })();
+</script>
 </body>
 </html>
